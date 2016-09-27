@@ -9,13 +9,16 @@
         *   [支付订单](#支付订单)
         *   [用户中心](#用户中心)
         *   [用户退出登录](#用户退出登录)
+开始的准备工作(#开始的准备工作)
 
 //Eclipse 引入：
 
-1.引入gamecatsdk库：File -> Import -> Android -> Existing Android Code Into WorkspaceNext -> Browser ->
+1.引入gamecatsdk库：
+File -> Import -> Android -> Existing Android Code Into WorkspaceNext -> Browser ->
  ->选择gamecatsdk工程目录，finish即可；
  
-2.依赖gamecatsdk库： 选择需要依赖gamecatsdk库的项目 ->  右键单击 -> Properties -> Android
+2.依赖gamecatsdk库： 
+选择需要依赖gamecatsdk库的项目 ->  右键单击 -> Properties -> Android
  -> 下方的Library栏，单击Add，添加之前gamecatsdk库项目即可。
 
 3.请把linkea_arug.data复制到assets目录下(联调和测试的文件不同，请记住在上线前把秘钥替换掉)
