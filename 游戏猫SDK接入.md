@@ -1,10 +1,10 @@
 
 *   [游戏猫SDK接入](#游戏猫SDK接入)
   *   [开始的准备工作](#开始的准备工作)
-                *   [引入游戏猫sdk库](#引入游戏猫sdk库)
-        *   <li>[配置AndroidManifest.xml](#配置AndroidManifestxml)
+        *   [引入游戏猫sdk库](#引入游戏猫sdk库)
+        *   [配置AndroidManifest.xml](#配置AndroidManifestxml)
         *   [在代码中接入SDK](#在代码中接入SDK)
-                *   [环境切换](#环境切换)
+        *   [环境切换](#环境切换)
         *   [账号登陆](#账号登陆)
         *   [支付订单](#支付订单)
         *   [用户中心](#用户中心)
@@ -20,7 +20,9 @@
 
 3.请把linkea_arug.data复制到assets目录下(联调和测试的文件不同，请记住在上线前把秘钥替换掉)
 （打开我们提供的demo可直接open指向GameCat_SDKDemo，即可关联导入进行编译）
-配置AndroidManifest.xml
+
+(#配置AndroidManifestxml)
+
 配置权限
 
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
