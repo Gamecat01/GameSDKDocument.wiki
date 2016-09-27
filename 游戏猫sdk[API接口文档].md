@@ -23,7 +23,9 @@
       接口URL：以创建订单时候,渠道上送的通知notifyUrl为准;
       使用场景：用户在游戏商城购买道具,调出sdk,然后进行支付,支付成功之后, sdk服务端通知渠道服务端支付结果,渠道服务端接收到支付成功的消息,则通知游戏cp进行发货处理.
       时序图如下：
+
        ![](https://github.com/Gamecat01/GameSDKDocument/blob/master/时序图1.png)
+
   协议需求：HTTP 协议, POST方式请求
   
   基本请求参数：
@@ -83,14 +85,8 @@
       接口URL：http://testsdk.youximao.cn/sdk/orderInfo  (联调环境)
       使用场景：渠道查询支付订单调用
       时序图如下：
-      
-      
-2![](https://github.com/Gamecat01/GameSDKDocument/blob/master/时序图2.png)
-
-
-
-
-
+            
+![](https://github.com/Gamecat01/GameSDKDocument/blob/master/时序图2.png)
 
        协议需求：HTTP 协议, POST方式请求
        基本请求参数：
