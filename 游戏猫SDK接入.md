@@ -1,16 +1,15 @@
-游戏猫SDK接入
-游戏猫SDK接入
-开始的准备工作
-引入游戏猫sdk库
-配置AndroidManifest.xml
-在代码中接入SDK
-环境切换
-账号登陆
-支付订单
-用户中心
-用户退出登录
-开始的准备工作
-引入游戏猫sdk库
+
+*   [游戏猫SDK接入](#游戏猫SDK接入)
+  *   [开始的准备工作](#开始的准备工作)
+                *   [引入游戏猫sdk库](#引入游戏猫sdk库)
+        *   <li>[配置AndroidManifest.xml](#配置AndroidManifestxml)
+        *   [在代码中接入SDK](#在代码中接入SDK)
+                *   [环境切换](#环境切换)
+        *   [账号登陆](#账号登陆)
+        *   [支付订单](#支付订单)
+        *   [用户中心](#用户中心)
+        *   [用户退出登录](#用户退出登录)
+
 //Eclipse 引入：
 
 1.引入gamecatsdk库：File -> Import -> Android -> Existing Android Code Into WorkspaceNext -> Browser ->
