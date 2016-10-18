@@ -6,4 +6,4 @@ Welcome to the GameSDKDocument wiki!
 
 和 
 
-**游戏猫接入文档**
+**游戏猫SDK接入**
