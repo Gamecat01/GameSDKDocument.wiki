@@ -8,7 +8,7 @@ Welcome to the GameSDKDocument wiki!
 
 **游戏猫SDK接入**
 
-**支付功能升级**
+**支付功能升级：**
 
 1、**zwxh5sdk-1.4.3升级zwxh5sdk-1.4.5.jar**
 
