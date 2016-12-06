@@ -10,5 +10,6 @@ Welcome to the GameSDKDocument wiki!
 
 **支付功能升级**
 
-**zwxh5sdk-1.4.3升级zwxh5sdk-1.4.5.jar**
-**gamecatsdk_1.0.x升级gamecatsdk_1.0.4.jar**
+1、**zwxh5sdk-1.4.3升级zwxh5sdk-1.4.5.jar**
+
+2、**gamecatsdk_1.0.x升级gamecatsdk_1.0.4.jar**
