@@ -31,6 +31,7 @@
 //android studio 项目导入 eclipse:
 
 手工改,
+
 1.在eclipse 上新建一个空的项目;
 
 2.点击android studio 中的android 视图,
