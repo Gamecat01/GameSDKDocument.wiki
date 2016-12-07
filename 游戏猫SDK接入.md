@@ -28,8 +28,7 @@
 3.请把linkea_arug.data复制到assets目录下(联调和测试的文件不同，请记住在上线前把秘钥替换掉)
 （打开我们提供的demo可直接open指向GameCat_SDKDemo，即可关联导入进行编译）
 
-android studio 项目导入 eclipse:
-
+//android studio 项目导入 eclipse:
 手工改,
 1.在eclipse 上新建一个空的项目;
 2.点击android studio 中的android 视图,
