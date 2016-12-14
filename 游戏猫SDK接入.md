@@ -1,4 +1,4 @@
-# 游戏猫SDK接入
+# 游戏猫SDK1.0.4版本接入
 
 *   [开始的准备工作](#开始的准备工作)
 *   [引入游戏猫sdk库](#引入游戏猫sdk库)
@@ -15,35 +15,29 @@
 ## <a name="开始的准备工作"></a>开始的准备工作
 	
 
-### <a name="引入游戏猫sdk库"></a>引入游戏猫sdk库
+### <a name="引入游戏猫sdk1.0.4版本库"></a>引入游戏猫sdk库
 
-//Eclipse 引入：
+Eclipse demo项目地址：
+<a href="https://github.com/Gamecat01/GameSDKDocument/tree/master/Eclipse/GameCatSDK">https://github.com/Gamecat01/GameSDKDocument/tree/master/Eclipse/GameCatSDK</a>
 
-1.引入gamecatsdk库：File -> Import -> Android -> Existing Android Code Into WorkspaceNext -> Browser ->
- ->选择gamecatsdk工程目录，finish即可；
+######eclipse导入
 
-2.依赖gamecatsdk库： 选择需要依赖gamecatsdk库的项目 ->  右键单击 -> Properties -> Android
- -> 下方的Library栏，单击Add，添加之前gamecatsdk库项目即可。
+1.引入GameCatSDK库：将GameCatSDK项目里libs下的jar包的复制到自己项目对应的libs目录下
+ 
+2.依赖GameCatSDK资源：将GameCatSDK项目里res下面的资源文件复制到自己项目对应的res目录下
 
-3.请把linkea_arug.data复制到assets目录下(联调和测试的文件不同，请记住在上线前把秘钥替换掉)
-（打开我们提供的demo可直接open指向GameCat_SDKDemo，即可关联导入进行编译）
+3.请把linkea_arug.data复制到assets目录下
 
-//android studio 项目导入 eclipse:
+Android Studio项目地址:
+<a href="https://github.com/Gamecat01/GameSDKDocument/tree/master/Android%20Studio/GameCatSDK">https://github.com/Gamecat01/GameSDKDocument/tree/master/Android%20Studio/GameCatSDK</a>
 
-手工改,
+######Android Studio导入
 
-1.在eclipse 上新建一个空的项目;
+1.引入GameCatSDK库：将GameCatSDK项目里libs下的jar包的复制到自己项目对应的libs目录下
+ 
+2.依赖GameCatSDK资源：将GameCatSDK项目里res下面的资源文件复制到自己项目对应的res目录下
 
-2.点击android studio 中的android 视图,
-        a.替换as 中的AndroidManifest.xml -> eclipse 中的AndroidManifest.xml;
-        b.替换as 中java 目录下源文件 -> eclipse 中的src 目录下的源文件;
-        c.替换as 中res 目录下资源文件 -> eclipse 中的res 目录下;
-        d.copy as中jniLibs 中的目录 -> eclipse 中的libs 目录下;
-        e.copy as中assets 中的目录 -> eclipse 中的assets 目录下;
-
-3.alt + enter, 选择sdk api 版本;
-
-4.eclipse 右键 -> android tools -> fix ,eclipse -> project -> clean project即可
+3.请把linkea_arug.data复制到assets目录下
 	
 ### <a name="配置AndroidManifestxml"></a>配置AndroidManifest.xml
 
@@ -104,28 +98,27 @@
 
 </span>
 
-配置平台的GameCatAppKey（应用ID）和GameCatChlId（渠道号） （我们会提供）
+配置平台的GameCatAppKey（应用ID，我们会提供）和GameCatChlId（渠道号，我们会提供）
 
      <span class="tag">&lt;meta-data</span>
             <span class="attribute-name">android:name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">GameCatAppKey</span><span class="delimiter">&quot;</span></span>  
-            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">我们提供</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>        
+            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">100001（我们提供）</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>        
 </span>
      <span class="tag">&lt;meta-data</span>
             <span class="attribute-name">android:name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">GameCatChlId</span><span class="delimiter">&quot;</span></span>  
-            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">我们提供</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>        
+            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">101（我们提供）</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>        
 </span></span>
 
 配置平台的数据统计（我们会提供）
 
 <span class="tag">&lt;meta-data</span>
             <span class="attribute-name">android:name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">com.alibaba.app.appkey</span><span class="delimiter">&quot;</span></span>  
-            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">我们提供</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>        
+            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content"> 23460235（我们提供）</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>        
 </span>
-     <span class="tag">&lt;meta-data</span>
+<span class="tag">&lt;meta-data</span>
             <span class="attribute-name">android:name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">com.alibaba.app.appsecret</span><span class="delimiter">&quot;</span></span>  
-            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">我们提供</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>      
-            <span class="tag">&lt;meta-data</span>
-
+            <span class="attribute-name">android:value</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">16f03772f8b20ecc7099662ae7e28207（我们提供）</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>      
+          
 </span>
 </pre>
 
@@ -135,18 +128,19 @@
 
 ### <a name="在代码中接入SDK"></a>环境切换
 
-方法：GameCatSDK.setEnvironment(Activity activity,int environment,String aesKey)
+方法：GameCatSDK.setEnvironment(Activity activity,int environment,String AESKey)
 _初始化时必须调用方法_
 
-| 参数 | 类型  | 说明 | 备注 |
-|-------|------|------|------|
-| activity| Activity | 游戏的活动中的activity |  | 
-|  environment | int  | 需要设置的环境   | （0代表联调环境，1代表正式环境）   |
-|  aesKey | String  | 数据传输加密的秘钥  |  需要我们提供  |
+| 参数 | 类型  | 必填 | 说明 | 备注 |
+|-------|------|------|------|------|
+| activity| Activity | 是 | 游戏的活动中的activity |  | 
+|  environment | int  | 是 | 需要设置的环境   | （0代表联调环境，1代表正式环境）   |
+|  AESKey | String  | 是 | 数据传输加密的秘钥  |  需要我们提供  |
 
 例子
-
-GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
+    
+    //联调环境
+    GameCatSDK.setEnvironment(activity, 0, "Ijh2OU4XH9Ydq7ap4x1Pow==");
 
 ### <a name="账号登陆"></a>账号登陆
 
@@ -154,11 +148,11 @@ GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
 
 方法：GameCatSDK.Login(Activity activity ,String gameId ,final GameCatSDKListener listener);
 
-| 参数 | 类型 | 说明 | 备注 |
-|------|-------|-------|--------|
-| activity | Activity | 游戏的活动中的activity | |
-| gameId  | String | 游戏的id | 我们平台分配的游戏id  |
-| listener  | GameCatSDKListener| 监听 | 成功会回调 |
+| 参数 | 类型    | 必填 | 说明   | 备注 |
+|------|-------|------|-------|--------|
+| activity | Activity | 是 | 游戏的活动中的activity | |
+| gameId  | String | 是 |游戏的id | platform+游戏名中文拼音+os(os 1:代表IOS，2：代表android), 如：haodong_shenyuhuanxiang_1 |
+| listener  | GameCatSDKListener| 是 | 监听 | 成功会回调 |
 
 返回值
 
@@ -174,6 +168,16 @@ GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
 
 
 例子
+
+	返回的数据格式：
+    "code": "000",
+    "data": {
+        "openId": "123456",
+        "token": "asdfasd123123",
+        "userId": "123123123123"
+    },
+    "message": "success"
+    }
 
     GameCatSDK.Login(activity,gameId,new GameCatSDKListener() {
                     @Override
@@ -207,27 +211,33 @@ GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
 
     GameCatSDK.Order(Activity activity,double amount, String cpDiscript, String codeNo, String notifyUrl,String extend,final GameCatSDKListener listener)
 
-|  参数  |  类型 |  说明  |  备注  |
-|------------|-----------|---------------------|-----|
-| activity   |  Activity |  当前活动的activity  |      |
-| amount     |     double      | 金额    |  最高限额为99万，最低为1，必须为整数。（测试时可输入0.1,如果在支付环节使用喵点支付，可以提供手机号让我们充值）    
-|	cpDiscript | String | 产品介绍 |  |
-|	codeNo  |  String  | 订单编号 | 用于对账跟发货凭证（必须唯一）  |
-|	notifyUrl  | String | 发货回调地址 | 通知游戏端发货的地址 |
-|	extend | String | 游戏方的透传参数 | 传进什么我们都会按原数据返回，（建议用jsonString） |
-|   listener   |   GameCatSDKListener |  订单回调监听  | 成功失败都会回调codeNo，成功支付会服务器通知 |
+|  参数  |  类型 |  必填 |说明  |  备注  |
+|------------|-----------|-------|---------------------|-----|
+| activity   |  Activity | 是 | 当前活动的activity  |      |
+| amount     |     double      | 是 | 金额    |  最高限额为99万，最低为1，必须为整数。（测试时可输入0.1,如果在支付环节使用喵点支付，可以提供手机号让我们充值）    
+|	disecription | String | 是 | 产品介绍 |  |
+|	codeNo  |  String  | 是 | 订单编号 | 用于对账跟发货凭证（必须唯一）  |
+|	notifyUrl  | String | 是 | 发货回调地址 | 通知游戏端发货的地址 |
+|	extend | String | 否 | 游戏方的透传参数 | 传进什么我们都会按原数据返回，（建议用jsonString） |
+|   listener   |   GameCatSDKListener | 是 | 订单回调监听  | 成功失败都会回调codeNo，成功支付会服务器通知 |
 
     注意：游戏和我们平台的对单是通过codeNo，所以请确保订单号唯一性。
 ###例子
+	返回的数据格式：
+	 {
+      "codeNo": "11111",
+      "message": "支付失败"
+     }
+    
      GameCatSDK.Order(activity,0.1,  "倚天剑", "123456", "http://               mock.youximao.cn/mockjsdata/11/sdk/notify","这是1区张无忌的订单",new GameCatSDKListener() {
                     @Override
                     public void onSuccess(JSONObject message) {
-                      json形式回调codeNo
+                     //json形式回调codeNo（如上）
                     }
 
                     @Override
                     public void onFail(String message) {
-                         jsonString形式回调codeNo
+                         //json形式回调codeNo（如上）
                     }
                 });
        
@@ -246,16 +256,22 @@ GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
 
 例子
 
+		返回的数据
+    	{
+     		"code": "002",
+     		"data":“”,
+     		"message": "登录token失效"
+    	}
           GameCatSDK.UserCenter(activity,new GameCatSDKListener() {
           
                     @Override
                     public void onSuccess(JSONObject message) {
-
+								//登录成功
                     }
 
                     @Override
                     public void onFail(String message) {
-
+								//登录失败
                     }
                 });         
 
@@ -267,17 +283,23 @@ GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
 
 		GameCatSDK.sdkCancelListener(final GameCatSDKListener listener);
 		
-|参数  |说明    |备注  |      |
-|-----|-------|------|------|
-|listener |GameCatSDKListener |监听|成功会回调|
+|参数  |说明    | 必填 |备注  |      |
+|-----|-------|-----|------|------|
+|listener | GameCatSDKListener | 是 | 监听 | 成功会回调 |
 
 例子
-
+	
+	返回的数据
+    {
+     "code": "002",
+     "data":“”,
+     "message": "登录token失效"
+    }
+    
      GameCatSDK.sdkCancelListener(new GameCatSDKListener() {
             @Override
             public void onSuccess(final JSONObject message) {
-
-                //请在这里做退出到登录界面的操作
+                //登录失效或者例如支付发生登录token失效的时候会调用
             }
 
             @Override
@@ -289,4 +311,8 @@ GameCatSDK.setEnvironment(activity,0,"Ijh2OU4XH9Ydq7ap4x1Pow==");
 
 
 
-更多数据请看demo或咨询技术支持
+更多数据请看demo:
+
+<a href="https://github.com/Gamecat01/GameSDKDocument">https://github.com/Gamecat01/GameSDKDocument</a>
+
+咨询技术支持QQ:502780809
